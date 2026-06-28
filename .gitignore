@@ -1,0 +1,25 @@
+# Environments
+backend/venv/
+.venv/
+env/
+venv/
+ENV/
+
+# Python Cache
+**/__pycache__/
+**/*.pyc
+**/*.pyo
+**/*.pyd
+
+# Node.js
+**/node_modules/
+**/dist/
+frontend/dist/
+
+# Spixo Database
+backend/spixo.db
+
+# OS Files
+.DS_Store
+Thumbs.db
+Desktop.ini
