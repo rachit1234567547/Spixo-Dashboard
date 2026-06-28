@@ -29,10 +29,10 @@ export default function KPICards({ data }) {
   return (
     <div className="grid-3">
       {/* Average Delivery Time Card */}
-      <div className="glass-card kpi-card cyan fade-in">
+      <div className="glass-card kpi-card teal fade-in">
         <div className="kpi-header">
           <span className="kpi-title">Avg Delivery Time</span>
-          <div className="kpi-icon-wrapper text-cyan" style={{ color: 'var(--accent-cyan)' }}>
+          <div className="kpi-icon-wrapper" style={{ color: 'var(--accent-teal)' }}>
             <ClockIcon />
           </div>
         </div>
@@ -45,7 +45,7 @@ export default function KPICards({ data }) {
       </div>
 
       {/* Stockout Rate Card */}
-      <div className={`glass-card kpi-card ${stockout_rate > 5 ? 'pink' : 'green'} fade-in`} style={{ animationDelay: '0.1s' }}>
+      <div className={`glass-card kpi-card ${stockout_rate > 5 ? 'orange' : 'green'} fade-in`} style={{ animationDelay: '0.1s' }}>
         <div className="kpi-header">
           <span className="kpi-title">Stockout Rate</span>
           <div className="kpi-icon-wrapper" style={{ color: stockout_rate > 5 ? 'var(--accent-red)' : 'var(--accent-green)' }}>

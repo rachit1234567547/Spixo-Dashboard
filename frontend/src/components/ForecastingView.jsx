@@ -157,11 +157,11 @@ function DemandForecastChart({ history, tomorrowStandard, tomorrowPromo }) {
           strokeLinejoin="round"
         />
 
-        {/* Promo Scenario Path (Pink, Dashed) */}
+        {/* Promo Scenario Path (Emerald, Dashed) */}
         <path
           d={promoPath}
           fill="none"
-          stroke="var(--accent-pink)"
+          stroke="var(--accent-emerald)"
           strokeWidth="3.5"
           strokeDasharray="6 4"
           strokeLinecap="round"
@@ -207,7 +207,7 @@ function DemandForecastChart({ history, tomorrowStandard, tomorrowPromo }) {
           cy={tomorrowPromoY}
           r={hoveredPoint && hoveredPoint.index === promoPoint.index && hoveredPoint.type === 'promo' ? "7" : "5"}
           fill="var(--bg-dark)"
-          stroke="var(--accent-pink)"
+          stroke="var(--accent-emerald)"
           strokeWidth="3"
           style={{ cursor: 'pointer', transition: 'r 0.1s ease' }}
           onMouseEnter={() => setHoveredPoint(promoPoint)}
@@ -257,7 +257,7 @@ function DemandForecastChart({ history, tomorrowStandard, tomorrowPromo }) {
           <span style={{ color: 'var(--text-secondary)' }}>Standard Forecast</span>
         </div>
         <div style={{ display: 'flex', alignItems: 'center', gap: '0.35rem' }}>
-          <div style={{ width: '12px', height: '12px', borderRadius: '3px', border: '2px dashed var(--accent-pink)', background: 'transparent' }}></div>
+          <div style={{ width: '12px', height: '12px', borderRadius: '3px', border: '2px dashed var(--accent-emerald)', background: 'transparent' }}></div>
           <span style={{ color: 'var(--text-secondary)' }}>Promo Forecast (Scenario)</span>
         </div>
       </div>
@@ -340,7 +340,7 @@ export default function ForecastingView({ forecastData, stores }) {
         <div className="glass-card" style={{ padding: '0.5rem 1rem', display: 'flex', gap: '1.5rem', borderRadius: '12px' }}>
           <div>
             <div style={{ fontSize: '0.7rem', color: 'var(--text-muted)', textTransform: 'uppercase' }}>MAE</div>
-            <div style={{ fontSize: '1rem', fontWeight: 'bold', color: 'var(--accent-cyan)' }}>{metrics.mae}</div>
+            <div style={{ fontSize: '1rem', fontWeight: 'bold', color: 'var(--accent-teal)' }}>{metrics.mae}</div>
           </div>
           <div style={{ borderLeft: '1px solid var(--card-border)', paddingLeft: '1.5rem' }}>
             <div style={{ fontSize: '0.7rem', color: 'var(--text-muted)', textTransform: 'uppercase' }}>RMSE</div>
@@ -403,7 +403,7 @@ export default function ForecastingView({ forecastData, stores }) {
                 </div>
                 <div style={{ borderLeft: '1px solid var(--card-border)', paddingLeft: '1.5rem' }}>
                   <div style={{ fontSize: '0.8rem', color: 'var(--text-muted)' }}>Promo Scenario Forecast</div>
-                  <div style={{ fontSize: '1.25rem', fontWeight: 'bold', color: 'var(--accent-pink)' }}>
+                  <div style={{ fontSize: '1.25rem', fontWeight: 'bold', color: 'var(--accent-emerald)' }}>
                     {selectedForecast.promo_predicted_demand} units
                   </div>
                 </div>
@@ -425,7 +425,7 @@ export default function ForecastingView({ forecastData, stores }) {
         {/* Feature Importance Panel */}
         <div className="glass-card" style={{ display: 'flex', flexDirection: 'column', gap: '1.25rem' }}>
           <h2>
-            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" style={{ color: 'var(--accent-pink)' }}><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" style={{ color: 'var(--accent-emerald)' }}><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
             Model Insights (Feature Importances)
           </h2>
           
@@ -459,7 +459,7 @@ export default function ForecastingView({ forecastData, stores }) {
                       className="feature-bar-fill" 
                       style={{ 
                         width: `${item.importance * 100}%`,
-                        background: idx === 0 ? 'linear-gradient(90deg, var(--accent-pink), var(--primary))' : 'var(--primary)'
+                        background: idx === 0 ? 'linear-gradient(90deg, var(--accent-emerald), var(--primary))' : 'var(--primary)'
                       }}
                     ></div>
                   </div>
